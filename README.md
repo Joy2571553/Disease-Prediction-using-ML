@@ -66,28 +66,28 @@ The selected models are evaluated on the held-out test set. The notebook calcula
 
 The best model is selected based on cross-validation F1-score, not on the test-set score. This keeps the test set as an independent evaluation set.
 
- Results
+ ## Results
 
- Class Distribution
-![Class Distribution](results/class_distribution.png)
+### Class Distribution
+![Class Distribution](./results/class_distribution.png)
 
- Confusion Matrices
-![Confusion Matrices](results/confusion_matrices.png)
+### Confusion Matrices
+![Confusion Matrices](./results/confusion_matrices.png)
 
- Correlation Heatmap
-![Correlation Heatmap](results/correlation_heatmap.png)
+### Correlation Heatmap
+![Correlation Heatmap](./results/correlation_heatmap.png)
 
- Metric Comparison
-![Metric Comparison](results/metric_comparison.png)
+### Metric Comparison
+![Metric Comparison](./results/metric_comparison.png)
 
- ROC and PR Curves
-![ROC and PR Curves](results/roc_pr_curves.png)
+### ROC and PR Curves
+![ROC and PR Curves](./results/roc_pr_curves.png)
 
- Feature Importance
-![Feature Importance](results/feature_importance.png)
+### Feature Importance
+![Feature Importance](./results/feature_importance.png)
 
- Top Feature Distributions
-![Top Feature Distributions](results/top_feature_distributions.png)
+### Top Feature Distributions
+![Top Feature Distributions](./results/top_feature_distributions.png)
 
  
 
